@@ -7,6 +7,6 @@
     "start": "n8n"
   },
   "dependencies": {
-    "n8n": "^1.70.1"   // oder die aktuelle Version
+    "n8n": "^1.70.1"
   }
 }
